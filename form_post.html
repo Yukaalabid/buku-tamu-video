@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form Data Mahasiswa POST</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Form Input Mahasiswa (POST)</h1>
+    <form action="proses_post.php" method="POST">
+      <label for="xnama">Nama Mahasiswa</label>
+      <input id="xnama" name="xnama" type="text" required>
+
+      <label for="xnim">NIM</label>
+      <input id="xnim" name="xnim" type="text" required>
+
+      <label for="xalamat">Alamat</label>
+      <input id="xalamat" name="xalamat" type="text" required>
+
+      <label for="xprogramstudi">Program Studi</label>
+      <select id="xprogramstudi" name="xprogramstudi">
+        <option value="Sistem Informasi">Sistem Informasi</option>
+        <option value="Teknik Informatika">Teknik Informatika</option>
+        <option value="Manajemen">Manajemen</option>
+      </select>
+
+      <label>Jenis Kelamin</label>
+      <div class="pilihan">
+        <label><input type="radio" name="xjeniskelamin" value="Laki-laki" required> Laki-laki</label>
+        <label><input type="radio" name="xjeniskelamin" value="Perempuan"> Perempuan</label>
+      </div>
+
+      <button type="submit">Kirim Data</button>
+    </form>
+    <p><a href="index.php">Kembali ke Buku Tamu</a></p>
+  </main>
+</body>
+</html>
